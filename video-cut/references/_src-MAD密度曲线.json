@@ -1,0 +1,44 @@
+﻿[
+    {
+        "bv":  "BV19iN9e1ECh",
+        "densestSec":  "67-70 (17 cuts)",
+        "sparsestSec":  "3.5-6.5 (0 cuts)",
+        "longestShot":  "8.27s @246.3"
+    },
+    {
+        "bv":  "BV1dUhyzjEa7",
+        "densestSec":  "3.5-6.5 (10 cuts)",
+        "sparsestSec":  "6.5-9.5 (0 cuts)",
+        "longestShot":  "11.63s @18.0"
+    },
+    {
+        "bv":  "BV1LvWwz6ELo",
+        "densestSec":  "162.5-165.5 (11 cuts)",
+        "sparsestSec":  "7-10 (0 cuts)",
+        "longestShot":  "7.27s @75.6"
+    },
+    {
+        "bv":  "BV1mTJz6zEn8",
+        "densestSec":  "22.5-25.5 (4 cuts)",
+        "sparsestSec":  "3-6 (0 cuts)",
+        "longestShot":  "10.80s @0"
+    },
+    {
+        "bv":  "BV1U9SAB2EeX",
+        "densestSec":  "8-11 (10 cuts)",
+        "sparsestSec":  "0-3 (0 cuts)",
+        "longestShot":  "8.1s @8.1"
+    },
+    {
+        "bv":  "BV1WcXFBTE1N",
+        "densestSec":  "124-127 (13 cuts)",
+        "sparsestSec":  "11.5-14.5 (0 cuts)",
+        "longestShot":  "12.18s @0"
+    },
+    {
+        "bv":  "BV1X9b8zfEw2",
+        "densestSec":  "176.5-179.5 (12 cuts)",
+        "sparsestSec":  "0-3 (0 cuts)",
+        "longestShot":  "27.67s @27.7"
+    }
+]

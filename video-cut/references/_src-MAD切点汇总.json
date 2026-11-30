@@ -1,0 +1,86 @@
+﻿[
+    {
+        "bv":  "BV19iN9e1ECh",
+        "duration":  265.29,
+        "shots":  352,
+        "avgShot":  0.75,
+        "medianShot":  0.467,
+        "minShot":  0.033,
+        "maxShot":  8.267,
+        "shortPct":  78.4,
+        "midPct":  17.9,
+        "longPct":  3.7
+    },
+    {
+        "bv":  "BV1dUhyzjEa7",
+        "duration":  46.37,
+        "shots":  33,
+        "avgShot":  1.41,
+        "medianShot":  0.233,
+        "minShot":  0.033,
+        "maxShot":  11.633,
+        "shortPct":  69.7,
+        "midPct":  15.2,
+        "longPct":  15.2
+    },
+    {
+        "bv":  "BV1LvWwz6ELo",
+        "duration":  251.56,
+        "shots":  189,
+        "avgShot":  1.33,
+        "medianShot":  1.134,
+        "minShot":  0.066,
+        "maxShot":  7.267,
+        "shortPct":  46.6,
+        "midPct":  48.7,
+        "longPct":  4.8
+    },
+    {
+        "bv":  "BV1mTJz6zEn8",
+        "duration":  163.8,
+        "shots":  67,
+        "avgShot":  2.44,
+        "medianShot":  2.067,
+        "minShot":  0.033,
+        "maxShot":  10.797,
+        "shortPct":  11.9,
+        "midPct":  64.2,
+        "longPct":  23.9
+    },
+    {
+        "bv":  "BV1U9SAB2EeX",
+        "duration":  129.96,
+        "shots":  87,
+        "avgShot":  1.49,
+        "medianShot":  1.2,
+        "minShot":  0.033,
+        "maxShot":  8.1,
+        "shortPct":  46,
+        "midPct":  39.1,
+        "longPct":  14.9
+    },
+    {
+        "bv":  "BV1WcXFBTE1N",
+        "duration":  203.73,
+        "shots":  191,
+        "avgShot":  1.07,
+        "medianShot":  0.9,
+        "minShot":  0.033,
+        "maxShot":  12.182,
+        "shortPct":  62.3,
+        "midPct":  34.6,
+        "longPct":  3.1
+    },
+    {
+        "bv":  "BV1X9b8zfEw2",
+        "duration":  238.52,
+        "shots":  79,
+        "avgShot":  3.02,
+        "medianShot":  2.267,
+        "minShot":  0.033,
+        "maxShot":  27.667,
+        "shortPct":  31.6,
+        "midPct":  30.4,
+        "longPct":  38
+    }
+]
